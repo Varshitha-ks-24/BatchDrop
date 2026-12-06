@@ -2,6 +2,12 @@
 
 BatchDrop is a local-first MVP for neighborhood businesses to check whether nearby, ready delivery orders can share a route. The fictional demo includes three shops, a compatible pair, an over-capacity candidate, an urgent deadline, and an order still being prepared.
 
+## 🌐 Live Demo
+
+🚀 **Try BatchDrop:** [https://batch-drop.vercel.app/](https://batch-drop.vercel.app/)
+
+Explore the live BatchDrop application and test shared delivery route planning.
+
 ## Run locally
 
 ```sh
